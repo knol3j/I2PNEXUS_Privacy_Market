@@ -1,0 +1,5 @@
+{
+  "name": "I2P Nexus Marketplace",
+  "description": "A high-security, privacy-focused marketplace UI with mini-cart preview, vendor profiles, product filtering, and restricted messaging between accepted parties.",
+  "requestFramePermissions": []
+}
